@@ -60,7 +60,7 @@
       ],
       "dependencies": [],
       "blockers": [],
-      "last_verified": "2026-08-25",
+      "last_verified": "2026-12-02",
       "owner_or_authority": "Repository maintainers; human review for authority changes and field-tested promotion",
       "is_current": true
     },
@@ -92,7 +92,7 @@
       ],
       "dependencies": ["CAP-001", "CAP-002"],
       "blockers": [],
-      "last_verified": "2026-08-25",
+      "last_verified": "2026-12-02",
       "owner_or_authority": "Canonical cards control catalog content",
       "is_current": true
     },
@@ -153,7 +153,7 @@
       ],
       "dependencies": ["CAP-001", "CAP-003"],
       "blockers": [],
-      "last_verified": "2026-08-25",
+      "last_verified": "2026-12-02",
       "owner_or_authority": "UNKNOWN",
       "is_current": true
     },
@@ -168,7 +168,7 @@
       ],
       "dependencies": ["CAP-001", "CAP-003"],
       "blockers": [],
-      "last_verified": "2026-08-25",
+      "last_verified": "2026-12-02",
       "owner_or_authority": "UNKNOWN",
       "is_current": true
     },
@@ -183,7 +183,7 @@
       ],
       "dependencies": ["CAP-001", "CAP-003"],
       "blockers": [],
-      "last_verified": "2026-08-25",
+      "last_verified": "2026-12-02",
       "owner_or_authority": "UNKNOWN",
       "is_current": true
     },
@@ -198,7 +198,7 @@
       ],
       "dependencies": ["CAP-003", "CAP-008"],
       "blockers": [],
-      "last_verified": "2026-08-25",
+      "last_verified": "2026-12-02",
       "owner_or_authority": "UNKNOWN",
       "is_current": true
     },
@@ -232,7 +232,7 @@
       ],
       "dependencies": [],
       "blockers": ["BLK-004"],
-      "last_verified": "2026-08-25",
+      "last_verified": "2026-12-02",
       "owner_or_authority": "Repository contributors and human reviewers",
       "is_current": true
     },
