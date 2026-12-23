@@ -24,6 +24,12 @@ function packetFiles(directory, prefix = "") {
 }
 
 try {
+  // Check every input component before reading a potentially redirected manifest.
+  for (const directory of [path.join(root, "docs"), path.dirname(evidenceDirectory),
+    evidenceDirectory, path.dirname(packetDirectory)]) {
+    if (!fs.lstatSync(directory).isDirectory()) throw new Error("proof path must be a directory, not a symlink");
+  }
+  if (!fs.lstatSync(manifestPath).isFile()) throw new Error("manifest must be a regular file, not a symlink");
   const manifest = fs.readFileSync(manifestPath, "utf8");
   const expected = new Map();
   for (const match of manifest.matchAll(/^\| `([^`]+)` \| `([a-f0-9]{64})` \|\r?$/gm)) {
