@@ -84,6 +84,19 @@ test("symlinked packet files fail even when their bytes match", (t) => {
   assert.match(result.stderr, /symlink/);
 });
 
+test("NODE-008: redirected proof inputs must fail even with matching bytes", (t) => {
+  for (const input of [manifestPath, evidenceDirectory, `${evidenceDirectory}/packets`]) {
+    const root = fixture(t);
+    const target = path.join(root, input);
+    const original = path.join(root, "redirected");
+    fs.renameSync(target, original);
+    fs.symlinkSync(original, target, input === manifestPath ? "file" : "dir");
+    const result = verify(root);
+    assert.equal(result.status, 1, input);
+    assert.match(result.stderr, /symlink/);
+  }
+});
+
 test("an empty or duplicate manifest cannot pass as a complete packet", (t) => {
   const root = fixture(t);
   const manifest = path.join(root, manifestPath);
